@@ -1,0 +1,42 @@
+# MaterialLauncher / Версии
+
+**Категория** — Лаунчеры · Форки
+
+**Автор форка** — [koteey](https://github.com/koteey). Основа — [bmorcelli](https://github.com/bmorcelli/Launcher)/Launcher
+
+## Описание
+
+Форк Launcher 2.9.1 с изменённым интерфейсом. Основная сборка поддерживает русский язык, передачу файлов по USB-UART и проверку BIN на SD-карте.
+
+## Назначение
+
+Сравнить варианты форка. Назначение изменений взято из имён файлов, точный состав исправлений не подтверждён.
+
+## Прошивки
+
+| Файл | Тип | Особенности | Проверка на E32R28T |
+|---|---|---|---|
+| [launcher-CYD-2432S028-easteregg-jpeg-fixed.bin](JPEG/launcher-CYD-2432S028-easteregg-jpeg-fixed.bin) | Образ с 0x0 | По имени сборки — отображение JPEG | Отдельно не проверено |
+| [launcher-CYD-2432S028-jpeg-readswapped-favs.bin](JPEG/launcher-CYD-2432S028-jpeg-readswapped-favs.bin) | Образ с 0x0 | По имени сборки — отображение JPEG | Отдельно не проверено |
+| [launcher-CYD-2432S028-jpeg-swapbytes-favs-easteregg.bin](JPEG/launcher-CYD-2432S028-jpeg-swapbytes-favs-easteregg.bin) | Образ с 0x0 | По имени сборки — отображение JPEG | Отдельно не проверено |
+| [launcher-CYD-2432S028-f62066f7.bin](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/launcher-CYD-2432S028-f62066f7.bin) | Образ с 0x0 | Архивная версия лаунчера. Отличия не установлены | Отдельно не проверено |
+| [launcher-CYD-2432S028-factory.bin](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/launcher-CYD-2432S028-factory.bin) | Образ с 0x0 | Архивная версия лаунчера. Отличия не установлены | Отдельно не проверено |
+| [launcher-CYD-2432S028-firmware.bin](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/launcher-CYD-2432S028-firmware.bin) | Приложение | Архивная версия лаунчера. Отличия не установлены | Отдельно не проверено |
+| [launcher-CYD-2432S028-web-dashboard-controller.bin](%D0%92%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-web-dashboard-controller.bin) | Образ с 0x0 | По имени сборки — панель управления в браузере | Отдельно не проверено |
+| [launcher-CYD-2432S028-web-jpeg-converter.bin](%D0%92%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-web-jpeg-converter.bin) | Образ с 0x0 | По имени сборки — преобразование JPEG в веб-интерфейсе | Отдельно не проверено |
+| [launcher-CYD-2432S028-webui-fixed-stop-controller.bin](%D0%92%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-webui-fixed-stop-controller.bin) | Образ с 0x0 | По имени сборки — остановка веб-интерфейса | Отдельно не проверено |
+| [Launcher-CYD-2432S028.bin](%D0%94%D0%BE%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Launcher-CYD-2432S028.bin) | Образ с 0x0 | Архивная версия лаунчера. Отличия не установлены | Отдельно не проверено |
+| [launcher-CYD-2432S028-fav-copy-image-fixed.bin](%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-fav-copy-image-fixed.bin) | Образ с 0x0 | По имени сборки — копирование картинки избранного | Отдельно не проверено |
+| [launcher-CYD-2432S028-favs-folder.bin](%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-favs-folder.bin) | Образ с 0x0 | По имени сборки — папка избранного | Отдельно не проверено |
+| [launcher-CYD-2432S028-favs-progress-drawing-jpeg.bin](%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-favs-progress-drawing-jpeg.bin) | Образ с 0x0 | По имени сборки — индикатор выполнения и отрисовка JPEG | Отдельно не проверено |
+| [launcher-CYD-2432S028-favs-scan-jpeg-render.bin](%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-favs-scan-jpeg-render.bin) | Образ с 0x0 | По имени сборки — поиск избранного и показ JPEG | Отдельно не проверено |
+| [launcher-CYD-2432S028-material-ui-easteregg.bin](%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-material-ui-easteregg.bin) | Образ с 0x0 | По имени сборки — оформление интерфейса | Отдельно не проверено |
+| [launcher-CYD-2432S028-fixed-firmware.bin](%D0%98%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/launcher-CYD-2432S028-fixed-firmware.bin) | Приложение | Архивная версия лаунчера. Отличия не установлены | Отдельно не проверено |
+| [launcher-CYD-2432S028-fixed.bin](%D0%98%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/launcher-CYD-2432S028-fixed.bin) | Образ с 0x0 | Архивная версия лаунчера. Отличия не установлены | Отдельно не проверено |
+| [launcher-CYD-2432S028-pan-arrows-branding-fixed.bin](%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/launcher-CYD-2432S028-pan-arrows-branding-fixed.bin) | Образ с 0x0 | По имени сборки — стрелки перемещения изображения | Отдельно не проверено |
+| [launcher-CYD-2432S028-pan-arrows-mlauncher.bin](%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/launcher-CYD-2432S028-pan-arrows-mlauncher.bin) | Образ с 0x0 | По имени сборки — стрелки перемещения изображения | Отдельно не проверено |
+| [launcher-CYD-2432S028-navigation-text-firmware.bin](%D0%9D%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F/launcher-CYD-2432S028-navigation-text-firmware.bin) | Приложение | По имени сборки — подписи навигации | Отдельно не проверено |
+| [launcher-CYD-2432S028-navigation-text-fixed.bin](%D0%9D%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F/launcher-CYD-2432S028-navigation-text-fixed.bin) | Образ с 0x0 | По имени сборки — подписи навигации | Отдельно не проверено |
+| [launcher-CYD-2432S028-viewer-controls.bin](%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80/launcher-CYD-2432S028-viewer-controls.bin) | Образ с 0x0 | По имени сборки — управление просмотрщиком | Отдельно не проверено |
+
+[Вся коллекция](../../README.md)
