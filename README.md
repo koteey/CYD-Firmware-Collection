@@ -1,6 +1,6 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 90 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 93 файла BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/)
 
@@ -26,7 +26,7 @@
 | [CardCraft](CardCraft/) | 2 | [therezor](https://github.com/therezor/card-craft) | Основа порта на CYD · REZOR |
 | [Chatik](Chatik/) | 3 | — | Автор не установлен |
 | [cool-cyd](cool-cyd/) | 1 | — | Автор не установлен |
-| [CYD Browser](CYD%20Browser/) | 6 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
+| [CYD Browser](CYD%20Browser/) | 8 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [CYD Chess](CYD%20Chess/) | 1 | [larsi-org](https://github.com/larsi-org/cyd-chess) | Похожий проект, автор сборки не подтверждён |
 | [CYD Emulator](CYD%20Emulator/) | 7 | — | Автор не установлен |
 | [CYD Ready](CYD%20Ready/) | 1 | — | Автор не установлен |
@@ -41,7 +41,7 @@
 | [IR-Test](IR-Test/) | 2 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [Launcher](Launcher/) | 1 | [bmorcelli](https://github.com/bmorcelli/Launcher/releases/tag/2.9.1) | Оригинал с SD · SHA-256 |
 | Marauder | — | [justcallmekoko](https://github.com/justcallmekoko/ESP32Marauder) | Вероятный исходный проект |
-| [MaterialLauncher](MaterialLauncher/) | 25 | [bmorcelli](https://github.com/bmorcelli/Launcher) | Форк на базе Launcher 2.9.1, сборки koteey |
+| [MaterialLauncher](MaterialLauncher/) | 26 | [bmorcelli](https://github.com/bmorcelli/Launcher) | Форк на базе Launcher 2.9.1 и 3.1.0, сборки koteey |
 | [MFOS Generator](MFOS%20Generator/) | 1 | — | Автор не установлен |
 | [MicroPython](MicroPython/) | 1 | [micropython](https://github.com/micropython/micropython) | Основной проект, сборщик неизвестен |
 | [Minecraft MQTT](Minecraft%20MQTT/) | 3 | — | Автор не установлен |

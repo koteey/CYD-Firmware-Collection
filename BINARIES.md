@@ -16,6 +16,8 @@
 | Chatik | [chatikkkk.bin](Chatik/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/chatikkkk/chatikkkk.bin) | Приложение | На плате не проверено |
 | Chatik | [chatiks_cpp.bin](Chatik/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/chatiks_cpp/chatiks_cpp.bin) | Приложение | Проверить совместимость с E32R28T |
 | cool-cyd | [cool-cyd.bin](cool-cyd/cool-cyd.bin) | Приложение | Работает на E32R28T |
+| CYD Browser | [CYDBrowser-v3.2-0x0.bin](CYD%20Browser/v3.2/CYDBrowser-v3.2-0x0.bin) | Образ с 0x0 | Свайпы по двум осям, нужен сервер 3.2. На плате не проверено |
+| CYD Browser | [CYDBrowser-v3.2-launcher.bin](CYD%20Browser/v3.2/CYDBrowser-v3.2-launcher.bin) | Приложение | Свайпы по двум осям, нужен сервер 3.2. На плате не проверено |
 | CYD Browser | [CYDBrowser-v2-0x0.bin](CYD%20Browser/%D0%90%D1%80%D1%85%D0%B8%D0%B2/v2/CYDBrowser-v2-0x0.bin) | Образ с 0x0 | Архив. На плате не проверено. Сервер v2 проверен на ПК |
 | CYD Browser | [CYDBrowser-v2-launcher.bin](CYD%20Browser/%D0%90%D1%80%D1%85%D0%B8%D0%B2/v2/CYDBrowser-v2-launcher.bin) | Приложение | Архив. На плате не проверено. Сервер v2 проверен на ПК |
 | CYD Browser | [CYDBrowser-v3-0x0.bin](CYD%20Browser/%D0%90%D1%80%D1%85%D0%B8%D0%B2/v3/CYDBrowser-v3-0x0.bin) | Образ с 0x0 | Архив. v3. Сервер проверен на ПК, плата не проверена |
@@ -49,6 +51,7 @@
 | IR-Test | [IR-Test-E32R28T.bin](IR-Test/IR-Test-E32R28T.bin) | Приложение | Предположительно работает. Проверить ИК-модуль не удалось |
 | IR-Test | [IR-Test-firmware.factory.bin](IR-Test/IR-Test-firmware.factory.bin) | Образ с 0x0 | Предположительно работает. Проверить ИК-модуль не удалось |
 | Launcher | [Launcher-CYD-2432S028.bin](Launcher/Launcher-CYD-2432S028.bin) | Образ с 0x0 | На плате не проверено |
+| MaterialLauncher | [MateralLauncherDev-v2.bin](MaterialLauncher/v2/MateralLauncherDev-v2.bin) | Образ с 0x0 | Форк Launcher 3.1.0. На плате не проверено |
 | MaterialLauncher | [MateralLauncherDev-v1.bin](MaterialLauncher/MateralLauncherDev-v1.bin) | Образ с 0x0 | Основная сборка форка |
 | MaterialLauncher | [launcher-CYD-2432S028-easteregg-jpeg-fixed.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/JPEG/launcher-CYD-2432S028-easteregg-jpeg-fixed.bin) | Образ с 0x0 | Архив сборок форка |
 | MaterialLauncher | [launcher-CYD-2432S028-jpeg-readswapped-favs.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/JPEG/launcher-CYD-2432S028-jpeg-readswapped-favs.bin) | Образ с 0x0 | Архив сборок форка |
