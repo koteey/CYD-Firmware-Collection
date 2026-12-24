@@ -1,0 +1,44 @@
+# Файлы коллекции
+
+| Проект | Скачать BIN | Тип | Проверка на E32R28T |
+|---|---|---|---|
+| CardCraft | [minecraft_e32r28t_launcher.bin](CardCraft/minecraft_e32r28t_launcher.bin) | Приложение | Ошибка выделения DMA-памяти на тестовой плате |
+| CardCraft | [minecraft_e32r28t_merged_0x0.bin](CardCraft/minecraft_e32r28t_merged_0x0.bin) | Образ с 0x0 | Ошибка выделения DMA-памяти на тестовой плате |
+| CYD Browser | [CYDBrowser-v3.1-0x0.bin](CYD%20Browser/v3.1/CYDBrowser-v3.1-0x0.bin) | Образ с 0x0 | Полный образ, USB отдельно не проверен |
+| CYD Browser | [CYDBrowser-v3.1-launcher.bin](CYD%20Browser/v3.1/CYDBrowser-v3.1-launcher.bin) | Приложение | Проверено через лаунчер |
+| E32R28T Games | [e32r28t_games_launcher.bin](E32R28T%20Games/e32r28t_games_launcher.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| E32R28T Games | [firmware_merged_0x0.bin](E32R28T%20Games/firmware_merged_0x0.bin) | Образ с 0x0 | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| E32R28T Games | [firmware_merged_0x0-e78a75ed.bin](E32R28T%20Games/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%A0%D0%B0%D0%BD%D0%BD%D1%8F%D1%8F%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0/firmware_merged_0x0-e78a75ed.bin) | Образ с 0x0 | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| Freq | [Freq-E32R28T-TX.bin](Freq/Freq-E32R28T-TX.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| Freq | [Freq-firmware.factory.bin](Freq/Freq-firmware.factory.bin) | Образ с 0x0 | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| Freq | [Freq-CYD-IO22.bin](Freq/%D0%92%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B/IO22/Freq-CYD-IO22.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| Freq | [Freq-CYD-IO27.bin](Freq/%D0%92%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B/IO27/Freq-CYD-IO27.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| IR-Test | [IR-Test-E32R28T.bin](IR-Test/IR-Test-E32R28T.bin) | Приложение | Предположительно работает. Проверить ИК-модуль не удалось |
+| IR-Test | [IR-Test-firmware.factory.bin](IR-Test/IR-Test-firmware.factory.bin) | Образ с 0x0 | Предположительно работает. Проверить ИК-модуль не удалось |
+| MaterialLauncher | [MateralLauncherDev-v1.bin](MaterialLauncher/MateralLauncherDev-v1.bin) | Образ с 0x0 | Основная сборка форка |
+| MaterialLauncher | [launcher-CYD-2432S028-easteregg-jpeg-fixed.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/JPEG/launcher-CYD-2432S028-easteregg-jpeg-fixed.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-jpeg-readswapped-favs.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/JPEG/launcher-CYD-2432S028-jpeg-readswapped-favs.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-jpeg-swapbytes-favs-easteregg.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/JPEG/launcher-CYD-2432S028-jpeg-swapbytes-favs-easteregg.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-f62066f7.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/launcher-CYD-2432S028-f62066f7.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-factory.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/launcher-CYD-2432S028-factory.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-firmware.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/launcher-CYD-2432S028-firmware.bin) | Приложение | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-web-dashboard-controller.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%92%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-web-dashboard-controller.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-web-jpeg-converter.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%92%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-web-jpeg-converter.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-webui-fixed-stop-controller.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%92%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-webui-fixed-stop-controller.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [Launcher-CYD-2432S028.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%94%D0%BE%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Launcher-CYD-2432S028.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-fav-copy-image-fixed.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-fav-copy-image-fixed.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-favs-folder.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-favs-folder.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-favs-progress-drawing-jpeg.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-favs-progress-drawing-jpeg.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-favs-scan-jpeg-render.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5/launcher-CYD-2432S028-favs-scan-jpeg-render.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-material-ui-easteregg.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81/launcher-CYD-2432S028-material-ui-easteregg.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-fixed-firmware.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/launcher-CYD-2432S028-fixed-firmware.bin) | Приложение | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-fixed.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%98%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/launcher-CYD-2432S028-fixed.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-pan-arrows-branding-fixed.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/launcher-CYD-2432S028-pan-arrows-branding-fixed.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-pan-arrows-mlauncher.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/launcher-CYD-2432S028-pan-arrows-mlauncher.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-navigation-text-firmware.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%9D%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F/launcher-CYD-2432S028-navigation-text-firmware.bin) | Приложение | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-navigation-text-fixed.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%9D%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F/launcher-CYD-2432S028-navigation-text-fixed.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [launcher-CYD-2432S028-viewer-controls.bin](MaterialLauncher/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80/launcher-CYD-2432S028-viewer-controls.bin) | Образ с 0x0 | Архив сборок форка |
+| MaterialLauncher | [firmware.bin](MaterialLauncher/%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20PlatformIO/firmware.bin) | Приложение | Архив сборок форка |
+| MaterialLauncher | [firmware.factory.bin](MaterialLauncher/%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20PlatformIO/firmware.factory.bin) | Образ с 0x0 | Архив сборок форка |
+| Пульт | [PultRU-E32R28T.bin](%D0%9F%D1%83%D0%BB%D1%8C%D1%82/PultRU-E32R28T.bin) | Приложение | Работает на E32R28T |
+| Пульт | [Пульт-firmware.factory.bin](%D0%9F%D1%83%D0%BB%D1%8C%D1%82/%D0%9F%D1%83%D0%BB%D1%8C%D1%82-firmware.factory.bin) | Образ с 0x0 | Приложение работает на E32R28T. По USB отдельно не проверено |
