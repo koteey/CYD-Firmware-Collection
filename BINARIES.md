@@ -29,6 +29,8 @@
 | CYD Emulator | [minecruftt_cpp_nofail.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/Minecraft/minecruftt_cpp_nofail.bin) | Приложение | Для эмулятора |
 | CYD Emulator | [minecruftt_cpp_nofail_merged.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/Minecraft/minecruftt_cpp_nofail_merged.bin) | Образ с 0x0 | Для эмулятора |
 | CYD Emulator | [minecruftt_merged.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/Minecraft/minecruftt_merged.bin) | Образ с 0x0 | Для эмулятора |
+| CYD Media | [CYD-Media-1.4.bin](CYD%20Media/CYD-Media-1.4.bin) | Приложение для MaterialLauncher | Не проверено |
+| CYD Media | [CYD-Media-1.4.factory.bin](CYD%20Media/CYD-Media-1.4.factory.bin) | Образ с 0x0 | Не проверено |
 | CYD Ready | [firmware.bin](CYD%20Ready/firmware.bin) | Приложение | Не запускается на E32R28T |
 | CYD-Handheld | [CYD-Handheld-cyd.bin](CYD-Handheld/CYD-Handheld-cyd.bin) | Образ с 0x0 | Не работает на E32R28T |
 | CYDAlbumPlayer | [CYDAlbumPlayer.ino.bin](CYDAlbumPlayer/CYDAlbumPlayer.ino.bin) | Приложение | Работает на E32R28T. Искажает русские названия треков |

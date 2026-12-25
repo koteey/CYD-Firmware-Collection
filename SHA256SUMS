@@ -49,6 +49,7 @@
 83946d3d0f79dff44b35e744b50c4095ea0809385f3fc21bd6883fba85c57d30  CYD Browser/v3.2/CYDBrowser-v3.2-launcher.bin
 86b4ec1267ce511ec9d456b804f2c44b1bfa274b0680448c5116146657ce0cc1  E32R28T Games/firmware_merged_0x0.bin
 884d547b0c0f872d4c5c7544f5ecefad85bcba2a0df05706630977489b67c819  MP3Player/mp3player.bin
+8bd4dd6dd9f854bd657cd36d7b48b8eac44357f08edcde03c19a14f5cbf4e50d  CYD Media/CYD-Media-1.4.bin
 913dd447bce4098b5f88b28c46a59a7d2207d6501ffebb289ab0f7c2f567bcae  Weather Grrl/Weather Grrl.CYD.bin
 93e0dd640362508cfa4cab064641a0019d034baad3c0bc2973eb9214cca6ccaf  Freq/Freq-firmware.factory.bin
 94518d06f51ccb4aa1e0bccc57d0cff1005f6f7b96877db0df6a961087ade116  Tactility/Tactility (v3).v0.7.0.bin
@@ -67,6 +68,7 @@ b66559d7bae98a8d841fdc5d6e3aa7f22e10ce2b83205ec7ecc7a429f3c60f8a  MaterialLaunch
 b6c0851beb258d777775980c92ea8599fe26d936b970f69141ea9e2976ae50c8  Bad Apple/Версии/Сборка Antigravity/firmware.factory.bin
 b7d8d41534cb0c3e112513d860a26885eb9f0753e85bb04245a34d2a77665668  MaterialLauncher/Версии/Веб-интерфейс/launcher-CYD-2432S028-web-dashboard-controller.bin
 bb2802bf3a46dad5534ea52d25b2174f595aa2918c35c59b28f78de821b67149  Bad Apple/BadApple-TX-v2.bin
+bc5a08feb2488b74457ceb3d05650212fda4c13e124b5850a9d012b841e2bd42  CYD Media/CYD-Media-1.4.factory.bin
 bccc39b4a743ee3622673ebbae9c5b357b310a7d39082bb23de9e8685430cc08  Flappy Bird/Flappy_Bird.ino.esp32.bin
 c046e7fcb6919cd6e4996ac363781e413af17a310eed7889c10971cf5818a5c1  MaterialLauncher/Версии/Избранное/launcher-CYD-2432S028-favs-scan-jpeg-render.bin
 c32162261c008b52cf77085a38304c2dd4b1969896d1bd9f6d52613e0f3d4369  BestCalc/BestCalc.ino.bin
