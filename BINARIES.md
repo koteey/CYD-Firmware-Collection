@@ -45,6 +45,8 @@
 | Freq | [Freq-firmware.factory.bin](Freq/Freq-firmware.factory.bin) | Образ с 0x0 | Проект работает на E32R28T. Конкретная сборка не уточнена |
 | Freq | [Freq-CYD-IO22.bin](Freq/%D0%92%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B/IO22/Freq-CYD-IO22.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
 | Freq | [Freq-CYD-IO27.bin](Freq/%D0%92%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B/IO27/Freq-CYD-IO27.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
+| GitHub CYD | [GitHub-CYD-v1.0-launcher.bin](GitHub%20CYD/GitHub-CYD-v1.0-launcher.bin) | Приложение для MaterialLauncher | Не проверено |
+| GitHub CYD | [GitHub-CYD-v1.0-0x0.bin](GitHub%20CYD/GitHub-CYD-v1.0-0x0.bin) | Образ с 0x0 | Не проверено |
 | IR-Test | [IR-Test-E32R28T.bin](IR-Test/IR-Test-E32R28T.bin) | Приложение | Предположительно работает. Проверить ИК-модуль не удалось |
 | IR-Test | [IR-Test-firmware.factory.bin](IR-Test/IR-Test-firmware.factory.bin) | Образ с 0x0 | Предположительно работает. Проверить ИК-модуль не удалось |
 | Launcher | [Launcher-CYD-2432S028.bin](Launcher/Launcher-CYD-2432S028.bin) | Образ с 0x0 | На плате не проверено |
