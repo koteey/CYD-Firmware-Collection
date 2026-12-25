@@ -1,4 +1,4 @@
-﻿CYD Media 1.4   /   E32R28T
+CYD Media 1.4   /   E32R28T
 
 Музыка из текущей папки
 
@@ -65,7 +65,7 @@ CYD-Convert.exe для Windows
 Запусти и выбери файлы или перетащи их на EXE. Требуются ffmpeg.exe и ffprobe.exe в PATH или рядом с программой. Подойдут доступные этой сборке FFmpeg форматы, например MKV, AVI, WebM, MP4, OGG, M4A, AAC, TIFF и WebP. Защищённые и неподдерживаемые кодеки не конвертируются. Анимированный WebP и APNG берутся как одно фото. Результат появится в подпапке CYD рядом с оригиналами. Фото сохраняются в JPG, аудио в WAV, видео и GIF в CYM. Скопируй результат на карту. Для FAT32 дели большие ролики на части до 4 ГБ. На ПК нужно место для результата и временной звуковой дорожки.
 
 Тесты
-В CYD-Test.zip есть тестовые полосы с движением и короткий тон. Начни с небольшой громкости. У native.mp4 звука нет, у Проверка.cym есть. Сборка и проверка файлов выполнены на ПК. На E32R28T прошивка ещё не проверена.
+В CYD-Test.zip есть тестовые полосы с движением и короткий тон. Начни с небольшой громкости. У native.mp4 звука нет, у Проверка.cym есть. Сборка и проверка файлов выполнены на ПК. Прошивка проверена и работает на E32R28T.
 
 English
 Use CYD-Media-1.4.bin with MaterialLauncher or flash CYD-Media-1.4.factory.bin at 0x0 over USB after backing up. The full image replaces the bootloader and partition table. Extract CYD-Test.zip onto a FAT32 microSD. Tap the calibration marks on first boot. Press BOOT in the file list to recalibrate. Tap RU to switch to English. Bottom arrows change pages. Tap the page number to change category and SPEAKERS to switch to TX.

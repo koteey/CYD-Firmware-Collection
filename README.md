@@ -1,6 +1,6 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 94 файла BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 102 файла BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
 
@@ -28,7 +28,7 @@
 | [CYD Browser](CYD%20Browser/) | 8 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [CYD Chess](CYD%20Chess/) | 1 | [larsi-org](https://github.com/larsi-org/cyd-chess) | Похожий проект, автор сборки не подтверждён |
 | [CYD Emulator](CYD%20Emulator/) | 6 | koteey | QEMU, Espressif, адаптация под CYD |
-| [CYD Media](CYD%20Media/) | 2 | [koteey](https://github.com/koteey) | Медиаплеер с microSD и Bluetooth-аудио |
+| [CYD Media](CYD%20Media/) | 10 | [koteey](https://github.com/koteey) | Медиаплеер с microSD и Bluetooth-аудио. Версии 1.0–1.4 проверены на E32R28T |
 | [CYD Ready](CYD%20Ready/) | 1 | — | Автор не установлен |
 | [CYD-Handheld](CYD-Handheld/) | 1 | [DynaMight1124](https://github.com/DynaMight1124/CYD-MiniTV-Launcher/releases/tag/release) | Релиз · SHA-256 |
 | [CYDAlbumPlayer](CYDAlbumPlayer/) | 5 | [malaq88](https://github.com/malaq88/CYDAlbumPlayer) | Возможный оригинал по названию |
