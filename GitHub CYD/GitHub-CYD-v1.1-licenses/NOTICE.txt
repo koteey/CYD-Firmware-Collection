@@ -1,0 +1,5 @@
+LovyanGFX 1.3.0 source and license: https://github.com/lovyan03/LovyanGFX/tree/1.3.0
+Arduino ESP32 3.3.9 source (LGPL and component terms): https://github.com/espressif/arduino-esp32/tree/3.3.9
+ESP-IDF 5.5.4 source and license (includes native ESP32 ROM miniz API): https://github.com/espressif/esp-idf/tree/v5.5.4
+The existing GitHub CYD v1.0 display/UI source and precomputed glyphs are retained from the provided project. No additional font package is introduced by this update.
+Original source of the new application is included in the companion source archive; upstream library licenses apply to their respective components.

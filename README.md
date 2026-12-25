@@ -1,8 +1,8 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 103 файла BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 104 файла BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
-**[Скачать отдельные прошивки](BINARIES.md)** · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
+**[Скачать отдельные прошивки](BINARIES.md)** · [Компактная библиотека ZIP](https://github.com/koteey/CYD-Firmware-Collection/releases/latest/download/CYD-Binaries-Library.zip) · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
 
 ## Как выбрать файл
 
@@ -38,7 +38,7 @@
 | Evil-Project | — | [7h30th3r0n3](https://github.com/7h30th3r0n3/Evil-M5Project) | Вероятный исходный проект |
 | [Flappy Bird](Flappy%20Bird/) | 1 | — | Автор не установлен |
 | [Freq](Freq/) | 4 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
-| [GitHub CYD](GitHub%20CYD/) | 2 | [koteey](https://github.com/koteey) | Клиент GitHub для скачивания прошивок на microSD |
+| [GitHub CYD](GitHub%20CYD/) | 3 | [koteey](https://github.com/koteey) | Клиент GitHub для скачивания прошивок на microSD; 1.1 — загрузка и обновление библиотеки коллекции |
 | HaleHound | — | [JesseCHale](https://github.com/JesseCHale/HaleHound-CYD) | Проект по названию |
 | [IR-Test](IR-Test/) | 2 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [Launcher](Launcher/) | 1 | [bmorcelli](https://github.com/bmorcelli/Launcher/releases/tag/2.9.1) | Оригинал с SD · SHA-256 |
