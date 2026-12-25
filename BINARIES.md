@@ -39,6 +39,7 @@
 | CYD Media | [CYD-Media-1.3.factory.bin](CYD%20Media/CYD-Media-1.3.factory.bin) | Образ с 0x0 | Проверено, работает на E32R28T |
 | CYD Media | [CYD-Media-1.4.bin](CYD%20Media/CYD-Media-1.4.bin) | Приложение для MaterialLauncher | Проверено, работает на E32R28T |
 | CYD Media | [CYD-Media-1.4.factory.bin](CYD%20Media/CYD-Media-1.4.factory.bin) | Образ с 0x0 | Проверено, работает на E32R28T |
+| CYD PC Monitor | [CYD_PC_Monitor.bin](CYD%20PC%20Monitor/CYD_PC_Monitor.bin) | Приложение для MaterialLauncher | Скомпилировано, проверены формат, контрольная сумма и SHA-256; на E32R28T не проверено |
 | CYD Ready | [firmware.bin](CYD%20Ready/firmware.bin) | Приложение | Не запускается на E32R28T |
 | CYD-Handheld | [CYD-Handheld-cyd.bin](CYD-Handheld/CYD-Handheld-cyd.bin) | Образ с 0x0 | Не работает на E32R28T |
 | CYDAlbumPlayer | [CYDAlbumPlayer.ino.bin](CYDAlbumPlayer/CYDAlbumPlayer.ino.bin) | Приложение | Работает на E32R28T. Искажает русские названия треков |

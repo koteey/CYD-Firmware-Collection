@@ -1,0 +1,32 @@
+CYD PC Monitor — third-party notices and corresponding source references
+
+Windows companion:
+- Built with Rust 1.101.0, x86_64-pc-windows-gnu. Its statically linked
+  standard-library notices are in Rust-COPYRIGHT-library.html.
+  Upstream source, including the standard library:
+  https://github.com/rust-lang/rust/tree/1.101.0
+  https://github.com/rust-lang/rust/tree/1.101.0/library
+  https://static.rust-lang.org/dist/rustc-1.101.0-src.tar.xz
+- Uses Windows system APIs, Windows PowerShell, and optionally the existing
+  NVIDIA CLI. These OS/vendor components are not part of this archive.
+
+ESP32 firmware:
+- Arduino-ESP32 3.3.8 (GNU Lesser General Public License; upstream license
+  reproduced in Arduino-ESP32-LICENSE.md).
+  Exact source: https://github.com/espressif/arduino-esp32/tree/3.3.8
+- ESP-IDF v5.5.4 (exact version identified in the firmware app descriptor;
+  Apache license reproduced in ESP-IDF-LICENSE.txt).
+  Exact source: https://github.com/espressif/esp-idf/tree/v5.5.4
+  Arduino ESP32 library build tools: https://github.com/espressif/esp32-arduino-lib-builder
+- DejaVu Sans raster glyph subsets. See FONT-LICENSE.txt.
+  Source: https://github.com/dejavu-fonts/dejavu-fonts
+
+Optional LibreHardwareMonitor v0.9.6:
+- Unmodified official binary package; see LHM_LICENSE.txt,
+  LHM_THIRD-PARTY-NOTICES.txt and LHM_SOURCE.txt.
+  Source: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+  Release: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/tag/v0.9.6
+
+The CYD_PC_Monitor-source.zip contains editable application source, build.ps1,
+and build configuration to rebuild and relink against the SDK and libraries.
+Upstream component licenses and notices apply to their respective components.
