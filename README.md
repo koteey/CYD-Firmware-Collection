@@ -1,6 +1,6 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 93 файла BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 90 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/)
 
@@ -23,12 +23,11 @@
 | [Bad Apple](Bad%20Apple/) | 5 | — | Автор не установлен |
 | [BestCalc](BestCalc/) | 2 | — | Автор не установлен |
 | Bruce | — | [BruceDevices](https://github.com/BruceDevices/firmware/releases/tag/1.16.1) | Совпали две сборки 1.16.1, остальные не подтверждены |
-| [CardCraft](CardCraft/) | 2 | [therezor](https://github.com/therezor/card-craft) | Основа порта на CYD · REZOR |
 | [Chatik](Chatik/) | 3 | — | Автор не установлен |
 | [cool-cyd](cool-cyd/) | 1 | — | Автор не установлен |
 | [CYD Browser](CYD%20Browser/) | 8 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [CYD Chess](CYD%20Chess/) | 1 | [larsi-org](https://github.com/larsi-org/cyd-chess) | Похожий проект, автор сборки не подтверждён |
-| [CYD Emulator](CYD%20Emulator/) | 7 | — | Автор не установлен |
+| [CYD Emulator](CYD%20Emulator/) | 6 | — | Автор не установлен |
 | [CYD Ready](CYD%20Ready/) | 1 | — | Автор не установлен |
 | [CYD-Handheld](CYD-Handheld/) | 1 | [DynaMight1124](https://github.com/DynaMight1124/CYD-MiniTV-Launcher/releases/tag/release) | Релиз · SHA-256 |
 | [CYDAlbumPlayer](CYDAlbumPlayer/) | 5 | [malaq88](https://github.com/malaq88/CYDAlbumPlayer) | Возможный оригинал по названию |

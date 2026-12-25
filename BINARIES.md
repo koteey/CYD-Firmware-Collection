@@ -10,8 +10,6 @@
 | Bad Apple | [firmware.factory.bin](Bad%20Apple/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20Antigravity/firmware.factory.bin) | Образ с 0x0 | Проект работает на E32R28T. Конкретная сборка не уточнена |
 | BestCalc | [BestCalc.ino.bin](BestCalc/BestCalc.ino.bin) | Приложение | Проект работает на E32R28T. Конкретная сборка не уточнена |
 | BestCalc | [BestCalc.ino.merged.bin](BestCalc/BestCalc.ino.merged.bin) | Образ с 0x0 | Проект работает на E32R28T. Конкретная сборка не уточнена |
-| CardCraft | [minecraft_e32r28t_launcher.bin](CardCraft/minecraft_e32r28t_launcher.bin) | Приложение | Ошибка выделения DMA-памяти на тестовой плате |
-| CardCraft | [minecraft_e32r28t_merged_0x0.bin](CardCraft/minecraft_e32r28t_merged_0x0.bin) | Образ с 0x0 | Ошибка выделения DMA-памяти на тестовой плате |
 | Chatik | [chatiks_cpp1.bin](Chatik/chatiks_cpp1.bin) | Приложение | Работает на E32R28T |
 | Chatik | [chatikkkk.bin](Chatik/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/chatikkkk/chatikkkk.bin) | Приложение | На плате не проверено |
 | Chatik | [chatiks_cpp.bin](Chatik/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/chatiks_cpp/chatiks_cpp.bin) | Приложение | Проверить совместимость с E32R28T |
@@ -25,7 +23,6 @@
 | CYD Browser | [CYDBrowser-v3.1-0x0.bin](CYD%20Browser/v3.1/CYDBrowser-v3.1-0x0.bin) | Образ с 0x0 | Полный образ, USB отдельно не проверен |
 | CYD Browser | [CYDBrowser-v3.1-launcher.bin](CYD%20Browser/v3.1/CYDBrowser-v3.1-launcher.bin) | Приложение | Проверено через лаунчер |
 | CYD Chess | [CYD_Chess.ino.esp32.bin](CYD%20Chess/CYD_Chess.ino.esp32.bin) | Приложение | Работает на E32R28T |
-| CYD Emulator | [test_own_4mb.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/CardCraft/test_own_4mb.bin) | Образ с 0x0 | Для эмулятора |
 | CYD Emulator | [chatiks_cpp1_merged.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/Chatik/chatiks_cpp1_merged.bin) | Образ с 0x0 | Для эмулятора |
 | CYD Emulator | [minecruftt_cpp_merged.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/Minecraft/minecruftt_cpp_merged.bin) | Образ с 0x0 | Для эмулятора |
 | CYD Emulator | [minecruftt_cpp_merged_merged.bin](CYD%20Emulator/%D0%94%D0%BB%D1%8F%20%D1%8D%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0/Minecraft/minecruftt_cpp_merged_merged.bin) | Образ с 0x0 | Для эмулятора |
