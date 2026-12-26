@@ -1,12 +1,14 @@
 # MaterialLauncher
 
+**[Скачать v3 для E32R28T](v3/)** · Полный образ и обновление по USB с проверкой разметки.
+
 **Категория** — Лаунчеры · Форки
 
 **Автор форка** — [koteey](https://github.com/koteey). Основа — [bmorcelli](https://github.com/bmorcelli/Launcher)/Launcher
 
 ## Описание
 
-Форк Launcher 2.9.1 (v1) и 3.1.0 (v2) с изменённым интерфейсом. Основная сборка поддерживает русский язык, передачу файлов по USB-UART и проверку BIN на SD-карте.
+Форк Launcher 2.9.1 (v1) и 3.1.0 (v2 и v3) с изменённым интерфейсом. Основная сборка поддерживает русский язык, передачу файлов по USB-UART и проверку BIN на SD-карте.
 
 ## Назначение
 
@@ -26,6 +28,7 @@
 
 | Файл | Тип | Особенности | Проверка на E32R28T |
 |---|---|---|---|
+| [MateralLauncherDev-v3.bin](v3/MateralLauncherDev-v3.bin) | Образ с 0x0 | Только LCDWIKI E32R28T | На плате не проверено |
 | [MateralLauncherDev-v2.bin](v2/MateralLauncherDev-v2.bin) | Образ с 0x0 | Форк Launcher 3.1.0 | На плате не проверено |
 | [MateralLauncherDev-v1.bin](MateralLauncherDev-v1.bin) | Образ с 0x0 | Основной релиз форка с русским меню и обменом через USB | Основная сборка |
 | [launcher-CYD-2432S028-easteregg-jpeg-fixed.bin](%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8/JPEG/launcher-CYD-2432S028-easteregg-jpeg-fixed.bin) | Образ с 0x0 | По имени сборки — отображение JPEG | Отдельно не проверено |
