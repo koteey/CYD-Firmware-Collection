@@ -1,6 +1,6 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 107 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 108 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Компактная библиотека ZIP последнего релиза](https://github.com/koteey/CYD-Firmware-Collection/releases/latest/download/CYD-Binaries-Library.zip) · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
 
@@ -39,7 +39,7 @@
 | Evil-Project | — | [7h30th3r0n3](https://github.com/7h30th3r0n3/Evil-M5Project) | Вероятный исходный проект |
 | [Flappy Bird](Flappy%20Bird/) | 1 | — | Автор не установлен |
 | [Freq](Freq/) | 4 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
-| [GitHub CYD](GitHub%20CYD/) | 5 | [koteey](https://github.com/koteey) | Клиент GitHub для скачивания прошивок на microSD; 1.1 — обновление библиотеки ZIP; [1.2](GitHub%20CYD/README-v1.2.md) — инкрементальная синхронизация всех файлов main без обязательного ZIP; [1.3](GitHub%20CYD/README-v1.3.md) — быстрая сверка по кэшу хешей и отдельная полная проверка |
+| [GitHub CYD](GitHub%20CYD/) | 6 | [koteey](https://github.com/koteey) | Клиент GitHub для скачивания прошивок на microSD; 1.1 — обновление библиотеки ZIP; [1.2](GitHub%20CYD/README-v1.2.md) — инкрементальная синхронизация всех файлов main без обязательного ZIP; [1.3](GitHub%20CYD/README-v1.3.md) — быстрая сверка по кэшу хешей и отдельная полная проверка; [1.4](GitHub%20CYD/README-v1.4.md) — точечное обновление и откат с журналом microSD, без копирования всей библиотеки |
 | HaleHound | — | [JesseCHale](https://github.com/JesseCHale/HaleHound-CYD) | Проект по названию |
 | [IR-Test](IR-Test/) | 2 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [Launcher](Launcher/) | 1 | [bmorcelli](https://github.com/bmorcelli/Launcher/releases/tag/2.9.1) | Оригинал с SD · SHA-256 |
