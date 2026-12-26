@@ -61,6 +61,7 @@
 | GitHub CYD | [GitHub-CYD-v1.0-0x0.bin](GitHub%20CYD/GitHub-CYD-v1.0-0x0.bin) | Образ с 0x0 | Не проверено |
 | GitHub CYD | [GitHub-CYD-v1.1-launcher.bin](GitHub%20CYD/GitHub-CYD-v1.1-launcher.bin) | Приложение для MaterialLauncher | Сборка и формат BIN проверены; на E32R28T не проверено |
 | GitHub CYD | [GitHub-CYD-v1.2-launcher.bin](GitHub%20CYD/GitHub-CYD-v1.2-launcher.bin) | Приложение для MaterialLauncher | Сборка app-only, контрольная сумма и SHA-256, host-тесты сети и синхронизации прошли; на E32R28T не проверено |
+| GitHub CYD | [GitHub-CYD-v1.3-launcher.bin](GitHub%20CYD/GitHub-CYD-v1.3-launcher.bin) | Приложение для MaterialLauncher | Сборка app-only и SHA-256, host-тесты кэша и синхронизации прошли; на E32R28T не проверено |
 | IR-Test | [IR-Test-E32R28T.bin](IR-Test/IR-Test-E32R28T.bin) | Приложение | Предположительно работает. Проверить ИК-модуль не удалось |
 | IR-Test | [IR-Test-firmware.factory.bin](IR-Test/IR-Test-firmware.factory.bin) | Образ с 0x0 | Предположительно работает. Проверить ИК-модуль не удалось |
 | Launcher | [Launcher-CYD-2432S028.bin](Launcher/Launcher-CYD-2432S028.bin) | Образ с 0x0 | На плате не проверено |
