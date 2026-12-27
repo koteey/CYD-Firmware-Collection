@@ -1,10 +1,10 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 109 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 110 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Компактная библиотека ZIP последнего релиза](https://github.com/koteey/CYD-Firmware-Collection/releases/latest/download/CYD-Binaries-Library.zip) · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
 
-[MaterialLauncher v3 для E32R28T](MaterialLauncher/v3/) — полный образ и отдельное обновление по USB.
+[MaterialLauncher v6 для E32R28T](MaterialLauncher/v6/) — полный образ и отдельное обновление по USB.
 
 ## Как выбрать файл
 
@@ -46,7 +46,7 @@
 | [IR-Test](IR-Test/) | 2 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [Launcher](Launcher/) | 1 | [bmorcelli](https://github.com/bmorcelli/Launcher/releases/tag/2.9.1) | Оригинал с SD · SHA-256 |
 | Marauder | — | [justcallmekoko](https://github.com/justcallmekoko/ESP32Marauder) | Вероятный исходный проект |
-| [MaterialLauncher](MaterialLauncher/) | 27 | [bmorcelli](https://github.com/bmorcelli/Launcher) | Форк на базе Launcher 2.9.1 и 3.1.0, сборки koteey |
+| [MaterialLauncher](MaterialLauncher/) | 28 | [bmorcelli](https://github.com/bmorcelli/Launcher) | Форк на базе Launcher 2.9.1 и 3.1.0, сборки koteey |
 | [MFOS Generator](MFOS%20Generator/) | 1 | — | Автор не установлен |
 | [MicroPython](MicroPython/) | 1 | [micropython](https://github.com/micropython/micropython) | Основной проект, сборщик неизвестен |
 | [Minecraft MQTT](Minecraft%20MQTT/) | 3 | — | Автор не установлен |

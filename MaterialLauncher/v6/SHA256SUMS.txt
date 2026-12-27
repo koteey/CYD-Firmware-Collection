@@ -1,0 +1,2 @@
+1a4d1d3d8c3e01b4c3f4091a063dc38fe28a89b11a268e65db0669e95a7e3abf  MateralLauncherDev-v6.bin
+2e2a5eb9ad951340133a8d4b01996cc3e4b84374b7d91bf38ddc09fd645abd3f  USB-update-only.zip

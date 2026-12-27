@@ -66,6 +66,7 @@
 | IR-Test | [IR-Test-E32R28T.bin](IR-Test/IR-Test-E32R28T.bin) | Приложение | Предположительно работает. Проверить ИК-модуль не удалось |
 | IR-Test | [IR-Test-firmware.factory.bin](IR-Test/IR-Test-firmware.factory.bin) | Образ с 0x0 | Предположительно работает. Проверить ИК-модуль не удалось |
 | Launcher | [Launcher-CYD-2432S028.bin](Launcher/Launcher-CYD-2432S028.bin) | Образ с 0x0 | На плате не проверено |
+| MaterialLauncher | [MateralLauncherDev-v6.bin](MaterialLauncher/v6/MateralLauncherDev-v6.bin) | Образ с 0x0 | LCDWIKI E32R28T. На плате не проверено |
 | MaterialLauncher | [MateralLauncherDev-v3.bin](MaterialLauncher/v3/MateralLauncherDev-v3.bin) | Образ с 0x0 | LCDWIKI E32R28T. На плате не проверено |
 | MaterialLauncher | [MateralLauncherDev-v2.bin](MaterialLauncher/v2/MateralLauncherDev-v2.bin) | Образ с 0x0 | Форк Launcher 3.1.0. На плате не проверено |
 | MaterialLauncher | [MateralLauncherDev-v1.bin](MaterialLauncher/MateralLauncherDev-v1.bin) | Образ с 0x0 | Основная сборка форка |
