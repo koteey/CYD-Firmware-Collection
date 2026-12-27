@@ -1,6 +1,6 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 113 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 114 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Компактная библиотека ZIP последнего релиза](https://github.com/koteey/CYD-Firmware-Collection/releases/latest/download/CYD-Binaries-Library.zip) · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
 
@@ -34,6 +34,7 @@
 | [CYD Minesweeper](CYD%20Minesweeper/) | 1 | [koteey](https://github.com/koteey) | Нативный русскоязычный «Сапёр» с сенсорным управлением; приложение для MaterialLauncher |
 | [CYD PC Monitor](CYD%20PC%20Monitor/) | 1 | [koteey](https://github.com/koteey) | Мониторинг ПК Windows по Wi-Fi; приложение для MaterialLauncher |
 | [CYD Ready](CYD%20Ready/) | 1 | — | Автор не установлен |
+| [CYD Storyteller](CYD%20Storyteller/) | 1 | [koteey](https://github.com/koteey) | Онлайн-сказочник с русским интерфейсом; приложение для MaterialLauncher |
 | [CYD-Handheld](CYD-Handheld/) | 1 | [DynaMight1124](https://github.com/DynaMight1124/CYD-MiniTV-Launcher/releases/tag/release) | Релиз · SHA-256 |
 | [CYDAlbumPlayer](CYDAlbumPlayer/) | 5 | [malaq88](https://github.com/malaq88/CYDAlbumPlayer) | Возможный оригинал по названию |
 | [CYDPaint](CYDPaint/) | 1 | [samiralam5755](https://github.com/samiralam5755/quadever-firmware-assets/releases/tag/firmwares) | Совпал файл в каталоге QuadEver. Автор неизвестен |

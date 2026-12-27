@@ -44,6 +44,7 @@
 | CYD Minesweeper | [CYD-Minesweeper-v1.0-launcher.bin](CYD%20Minesweeper/CYD-Minesweeper-v1.0-launcher.bin) | Приложение для MaterialLauncher | Скомпилировано, проверены формат, контрольная сумма и SHA-256; host-тесты логики и жестов прошли; на E32R28T не проверено |
 | CYD PC Monitor | [CYD_PC_Monitor.bin](CYD%20PC%20Monitor/CYD_PC_Monitor.bin) | Приложение для MaterialLauncher | Скомпилировано, проверены формат, контрольная сумма и SHA-256; на E32R28T не проверено |
 | CYD Ready | [firmware.bin](CYD%20Ready/firmware.bin) | Приложение | Не запускается на E32R28T |
+| CYD Storyteller | [CYD-Storyteller-v1.0-launcher.bin](CYD%20Storyteller/CYD-Storyteller-v1.0-launcher.bin) | Приложение для MaterialLauncher | Сборка, структурная проверка и host-тесты пройдены; на E32R28T не проверено |
 | CYD-Handheld | [CYD-Handheld-cyd.bin](CYD-Handheld/CYD-Handheld-cyd.bin) | Образ с 0x0 | Не работает на E32R28T |
 | CYDAlbumPlayer | [CYDAlbumPlayer.ino.bin](CYDAlbumPlayer/CYDAlbumPlayer.ino.bin) | Приложение | Работает на E32R28T. Искажает русские названия треков |
 | CYDAlbumPlayer | [CYDAlbumPlayer.ino.merged.bin](CYDAlbumPlayer/CYDAlbumPlayer.ino.merged.bin) | Образ с 0x0 | То же приложение с ошибкой кириллицы. Через USB отдельно не проверено |
