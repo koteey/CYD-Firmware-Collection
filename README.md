@@ -1,6 +1,6 @@
 # Сборник прошивок для CYD
 
-Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 111 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
+Коллекция для **E32R28T / ESP32-2432S028R** с экраном 2,8″. В репозитории 113 файлов BIN. Для остальных проектов собраны ссылки и сведения о происхождении.
 
 **[Скачать отдельные прошивки](BINARIES.md)** · [Компактная библиотека ZIP последнего релиза](https://github.com/koteey/CYD-Firmware-Collection/releases/latest/download/CYD-Binaries-Library.zip) · [Контрольные суммы](SHA256SUMS) · [Проверки](TESTS.md) · [MaterialLauncher](MaterialLauncher/) · [CYD Browser](CYD%20Browser/) · [Эмулятор для Windows x64](CYD%20Emulator/)
 
@@ -30,7 +30,7 @@
 | [CYD Browser](CYD%20Browser/) | 8 | [koteey](https://github.com/koteey) | Локальная сборка коллекции |
 | [CYD Chess](CYD%20Chess/) | 1 | [larsi-org](https://github.com/larsi-org/cyd-chess) | Похожий проект, автор сборки не подтверждён |
 | [CYD Emulator](CYD%20Emulator/) | 6 | koteey | QEMU, Espressif, адаптация под CYD |
-| [CYD Media](CYD%20Media/) | 10 | [koteey](https://github.com/koteey) | Медиаплеер с microSD и Bluetooth-аудио. Версии 1.0–1.4 проверены на E32R28T |
+| [CYD Media](CYD%20Media/) | 12 | [koteey](https://github.com/koteey) | Медиаплеер с microSD и Bluetooth-аудио. Версии 1.0–1.4 проверены на E32R28T, 1.5 — на ПК |
 | [CYD Minesweeper](CYD%20Minesweeper/) | 1 | [koteey](https://github.com/koteey) | Нативный русскоязычный «Сапёр» с сенсорным управлением; приложение для MaterialLauncher |
 | [CYD PC Monitor](CYD%20PC%20Monitor/) | 1 | [koteey](https://github.com/koteey) | Мониторинг ПК Windows по Wi-Fi; приложение для MaterialLauncher |
 | [CYD Ready](CYD%20Ready/) | 1 | — | Автор не установлен |

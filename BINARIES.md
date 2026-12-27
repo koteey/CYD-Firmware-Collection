@@ -39,6 +39,8 @@
 | CYD Media | [CYD-Media-1.3.factory.bin](CYD%20Media/CYD-Media-1.3.factory.bin) | Образ с 0x0 | Проверено, работает на E32R28T |
 | CYD Media | [CYD-Media-1.4.bin](CYD%20Media/CYD-Media-1.4.bin) | Приложение для MaterialLauncher | Проверено, работает на E32R28T |
 | CYD Media | [CYD-Media-1.4.factory.bin](CYD%20Media/CYD-Media-1.4.factory.bin) | Образ с 0x0 | Проверено, работает на E32R28T |
+| CYD Media | [CYD-Media-1.5.bin](CYD%20Media/CYD-Media-1.5.bin) | Приложение для MaterialLauncher | Проверка на ПК. На плате не проверено |
+| CYD Media | [CYD-Media-1.5.factory.bin](CYD%20Media/CYD-Media-1.5.factory.bin) | Образ с 0x0 | Проверка на ПК. На плате не проверено |
 | CYD Minesweeper | [CYD-Minesweeper-v1.0-launcher.bin](CYD%20Minesweeper/CYD-Minesweeper-v1.0-launcher.bin) | Приложение для MaterialLauncher | Скомпилировано, проверены формат, контрольная сумма и SHA-256; host-тесты логики и жестов прошли; на E32R28T не проверено |
 | CYD PC Monitor | [CYD_PC_Monitor.bin](CYD%20PC%20Monitor/CYD_PC_Monitor.bin) | Приложение для MaterialLauncher | Скомпилировано, проверены формат, контрольная сумма и SHA-256; на E32R28T не проверено |
 | CYD Ready | [firmware.bin](CYD%20Ready/firmware.bin) | Приложение | Не запускается на E32R28T |
